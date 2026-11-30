@@ -1,13 +1,13 @@
 ## Code time of the week (updated every 19:00 UTC)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-6%2C884%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-6%2C891%20hrs%2050%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-113%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-118%20hrs%2022%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 233.2 kB Used in GitHub's Storage 
+> 📦 233.4 kB Used in GitHub's Storage 
  > 
 > 🏆 1,477 Contributions in the Year 2026
  > 
@@ -44,41 +44,41 @@ Sunday                   1559 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Rust                     13 hrs 26 mins      ███████████░░░░░░░░░░░░░░   43.76 % 
-Lua                      3 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-TOML                     2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-Markdown                 1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
-PowerShell               1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
+Rust                     11 hrs 24 mins      ███████████░░░░░░░░░░░░░░   42.74 % 
+Lua                      3 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
+TOML                     2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Markdown                 1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+JSON                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
 
 🔥 Editors: 
-VS Code                  22 hrs 21 mins      ██████████████████░░░░░░░   72.83 % 
-Claude Code              7 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   25.75 % 
-Zed                      26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+VS Code                  19 hrs 2 mins       ██████████████████░░░░░░░   71.29 % 
+Claude Code              7 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   27.07 % 
+Zed                      26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
 
 💻 Operating System: 
-Windows                  30 hrs 42 mins      █████████████████████████   100.00 % 
+Windows                  26 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 37 mins (54.14%)
+⏱ AI Coding Time: 14 hrs 5 mins (52.8%)
 
-✍️ 55,093 lines written by AI, 1,353 lines written by hand (97.6% AI-written)
+✍️ 53,323 lines written by AI, 1,260 lines written by hand (97.69% AI-written)
 
-🔤 9,712,240 Input Tokens, 2,585,573 Output Tokens
+🔤 9,233,991 Input Tokens, 2,324,276 Output Tokens
 
-💵 $332.51 Estimated AI Cost This Week
+💵 $297.18 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 218 AI Prompts
+🧠 10 AI Sessions, 185 AI Prompts
 
-Opus                     58,168 lines        █████████████████████████   100.00 % 
+Opus                     56,024 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.6% of written lines came from AI
-📝 Concise Prompter — average 230 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
-🚀 High AI Trust — 4.39% of changed lines were hand-edited
+🤖 AI-Driven — 97.69% of written lines came from AI
+📝 Concise Prompter — average 262 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
+🚀 High AI Trust — 4.32% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -86,5 +86,5 @@ Opus                     58,168 lines        ███████████�
 ![Lines of Code chart](https://raw.githubusercontent.com/SARDONYX-sard/SARDONYX-sard/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 00:16:40 UTC
+ Last Updated on 30/11/2026 01:08:00 UTC
 <!--END_SECTION:waka-->
