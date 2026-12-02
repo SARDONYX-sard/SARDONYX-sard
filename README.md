@@ -7,7 +7,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 233.2 kB Used in GitHub's Storage 
+> 📦 233.5 kB Used in GitHub's Storage 
  > 
 > 🏆 1,483 Contributions in the Year 2026
  > 
@@ -44,41 +44,41 @@ Sunday                   1559 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Rust                     11 hrs 40 mins      ████████████░░░░░░░░░░░░░   46.03 % 
-Lua                      2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-TOML                     2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
-Markdown                 1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.33 % 
-JSON                     1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Rust                     13 hrs 36 mins      ████████████░░░░░░░░░░░░░   49.00 % 
+Lua                      2 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
+TOML                     2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+Markdown                 1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
+JSON                     1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 52 mins      ██████████████████░░░░░░░   70.40 % 
-Claude Code              7 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   28.67 % 
-Zed                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+VS Code                  20 hrs 12 mins      ██████████████████░░░░░░░   72.73 % 
+Claude Code              7 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.42 % 
+Zed                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 
 💻 Operating System: 
-Windows                  25 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  27 hrs 46 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 10 mins (55.85%)
+⏱ AI Coding Time: 14 hrs 18 mins (51.5%)
 
-✍️ 53,323 lines written by AI, 1,131 lines written by hand (97.92% AI-written)
+✍️ 54,667 lines written by AI, 1,392 lines written by hand (97.52% AI-written)
 
-🔤 9,233,991 Input Tokens, 2,324,276 Output Tokens
+🔤 9,339,185 Input Tokens, 2,361,367 Output Tokens
 
-💵 $279.82 Estimated AI Cost This Week
+💵 $281.55 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 185 AI Prompts
+🧠 11 AI Sessions, 187 AI Prompts
 
-Opus                     55,749 lines        █████████████████████████   100.00 % 
+Opus                     57,094 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.92% of written lines came from AI
-📝 Concise Prompter — average 262 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
-🚀 High AI Trust — 3.09% of changed lines were hand-edited
+🤖 AI-Driven — 97.52% of written lines came from AI
+📝 Concise Prompter — average 261 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
+🚀 High AI Trust — 9.11% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -86,5 +86,5 @@ Opus                     55,749 lines        ███████████�
 ![Lines of Code chart](https://raw.githubusercontent.com/SARDONYX-sard/SARDONYX-sard/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:54:34 UTC
+ Last Updated on 02/12/2026 15:31:09 UTC
 <!--END_SECTION:waka-->
